@@ -1,3 +1,1 @@
 New line
-
-Second line
